@@ -1,0 +1,1 @@
+alias awss3cp='AWS_REQUEST_CHECKSUM_CALCULATION=when_required aws s3 cp'
