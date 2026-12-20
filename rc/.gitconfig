@@ -24,6 +24,6 @@
   pager = less -r
   editor = vim
   quotepath = false
-  autocrlf = false
+  autocrlf = input
 [init]
   defaultBranch = main
